@@ -342,6 +342,11 @@ h2.section-title em{font-style:italic;color:var(--gold);font-weight:400}
   font-weight:300;
 }
 
+/* ==== VIDEO DE PRESENTACIÓN ==== */
+.video-presentacion{background:var(--navy-deep);padding:4.5rem 1.5rem}
+.video-presentacion video{display:block;width:100%;max-width:1000px;height:auto;aspect-ratio:16/9;margin:0 auto;background:var(--navy-deep);border:1px solid var(--gold-dim)}
+@media(max-width:700px){.video-presentacion{padding:2.5rem 1rem}}
+
 /* ==== ¿LE SUENA FAMILIAR? ==== */
 .scenarios{background:var(--paper)}
 .scenarios-grid{
@@ -944,6 +949,14 @@ footer .gold-mark{color:var(--gold);opacity:.6;margin-bottom:1rem;font-size:1.1r
       </div>
     </div>
   </div>
+</section>
+
+<!-- VIDEO -->
+<section class="video-presentacion" id="video" aria-label="Video de presentación">
+  <video controls playsinline preload="none" width="1920" height="1080" poster="assets/video-portada.jpg">
+    <source src="assets/video-presentacion.mp4" type="video/mp4">
+    <a href="assets/video-presentacion.mp4">Ver el video de presentación</a>
+  </video>
 </section>
 
 <!-- ==== ESCENARIOS ==== -->
